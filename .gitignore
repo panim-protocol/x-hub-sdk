@@ -1,0 +1,21 @@
+# Rust build output
+target/
+**/target/
+Cargo.lock.bak
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local secrets — never commit
+*.key
+*.pem
+node.key
+.env
+.env.*
+!.env.example

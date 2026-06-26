@@ -1,0 +1,33 @@
+[workspace]
+resolver = "2"
+members  = [
+    "crates/panim-rpc",
+    "crates/x-hub-runtime",
+]
+
+[workspace.package]
+version      = "0.6.1"
+authors      = ["PANIM Protocol Team <opensource@panim.app>"]
+edition      = "2021"
+rust-version = "1.79"
+license      = "MIT OR Apache-2.0"
+repository   = "https://github.com/panim-protocol/x-hub-sdk"
+homepage     = "https://panim.app"
+readme       = "README.md"
+
+[workspace.dependencies]
+tokio       = { version = "1.39", features = ["full"] }
+serde       = { version = "1",     features = ["derive"] }
+ciborium    = "0.2"
+ed25519-dalek = "2.1"
+x25519-dalek  = "2.0"
+chacha20poly1305 = "0.10"
+thiserror   = "1.0"
+tracing     = "0.1"
+uuid        = { version = "1.10", features = ["v7"] }
+
+[profile.release]
+lto              = "fat"
+codegen-units    = 1
+strip            = "symbols"
+panic            = "abort"

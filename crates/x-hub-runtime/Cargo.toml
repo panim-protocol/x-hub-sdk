@@ -1,0 +1,16 @@
+[package]
+name        = "x-hub-runtime"
+description = "Embedded runtime for the PANIM X-HUB: binds the wire protocol to the NPU driver and the attestation co-processor."
+version.workspace      = true
+edition.workspace      = true
+rust-version.workspace = true
+license.workspace      = true
+authors.workspace      = true
+repository.workspace   = true
+homepage.workspace     = true
+
+[dependencies]
+panim-rpc = { path = "../panim-rpc", version = "0.6" }
+tokio     = { workspace = true }
+tracing   = { workspace = true }
+thiserror = { workspace = true }
